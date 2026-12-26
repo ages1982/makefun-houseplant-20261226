@@ -1,4 +1,4 @@
-"""Write the entry text."""
+"""Write the entry text (revised)."""
 import os
 
 TEXT = "You left me with a neighbour who watered me like a rumour — twice, vaguely, and only after I'd already filed for drought."
